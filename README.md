@@ -24,7 +24,7 @@ scaffold/
 │   └── network_test_run_001.log   # Sample serial log output from a test run
 │
 ├── tests/                         # All test files live here
-│   ├── test_node.py               # Unit tests — MeshNode         (69 tests)
+│   ├── test_node.py               # Unit tests — MeshNode          (69 tests)
 │   ├── test_message.py            # Unit tests — MeshMessage       (66 tests)
 │   ├── test_network.py            # Unit tests — MeshNetwork       (76 tests)
 │   ├── test_log_parser.py         # Unit tests — LogParser         (60 tests)
@@ -57,8 +57,8 @@ Python standard library (`re`, `dataclasses`, `datetime`, `enum`, `time`,
 ### 1 — Clone the repository and enter the project root
 
 ```bash
-git clone https://github.com/<your-username>/<your-repo>.git
-cd <your-repo>/scaffold
+git clone https://github.com/malikqsamawat-1513/WirepasOyAssignment.git
+cd WirepasOyAssignment/scaffold
 ```
 
 All commands in this guide must be run from `scaffold/` — the directory that
@@ -69,6 +69,8 @@ as a package on the import path.
 
 ```bash
 python3 -m venv .venv
+# or
+python -m venv .venv
 
 # macOS / Linux
 source .venv/bin/activate
