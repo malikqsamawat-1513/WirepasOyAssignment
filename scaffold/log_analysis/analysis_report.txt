@@ -1,0 +1,57 @@
+============================================================
+  MESH NETWORK LOG ANALYSIS REPORT
+============================================================
+  Log file : network_test_run_001.log
+  Entries  : 44 parsed
+  Period   : 08:30:00.100 -> 08:31:50.010 (109.9s)
+  Nodes    : 6 seen (0x001A, 0x001B, 0x001C, 0x001D, 0x001E, 0x0020)
+
+============================================================
+  1. REBOOT LOOP DETECTION
+============================================================
+  [WARNING]  Node 0x0020 — REBOOT LOOP DETECTED
+     Boots in window : 4
+     First boot      : 08:31:00.000
+     Last boot       : 08:31:22.000
+     Window duration : 22.0s
+
+============================================================
+  2. MESSAGE DELIVERY STATISTICS
+============================================================
+  Messages sent      : 5
+  Messages relayed   : 3
+  Messages delivered : 3
+  Messages failed    : 1
+  Delivery rate      : 60.0%
+  Breakdown by type  :
+    DATA                 3
+    DIAGNOSTIC           1
+    HEARTBEAT            1
+
+============================================================
+  3. NODES OFFLINE DUE TO LOW BATTERY
+============================================================
+  [WARNING]  Node 0x001E — WENT OFFLINE
+     [WARN] 08:30:10.000 -> battery at 19%
+     [WARN] 08:30:20.000 -> battery at 12%
+     [ERROR] 08:30:25.000 -> battery at 5%
+     Shutdown at     : 08:30:25.100
+     Reason          : Node shutdown complete
+
+============================================================
+  4. ALL ERRORS BY NODE
+============================================================
+  Node 0x001C:
+    [TX] Failed to deliver to 0x001E - node offline
+  Node 0x001E:
+    [BATT] Battery critically low (5%), shutting down
+  Node 0x0020:
+    [BOOT] Reboot loop detected - entering safe mode
+    [MESH] Failed to join network - no neighbors found
+    [MESH] Failed to join network - no neighbors found
+    [MESH] Failed to join network - no neighbors found
+    [MESH] Failed to join network - no neighbors found
+
+============================================================
+  END OF REPORT
+============================================================

@@ -1,0 +1,17 @@
+# ── Test runner ───────────────────────────────────────────────────────────────
+pytest==9.0.3
+
+# ── Runtime dependencies ──────────────────────────────────────────────────────
+# None. The simulator and all test files use only the Python standard library:
+#
+#   dataclasses   — MeshMessage, LogEntry data models
+#   datetime      — log timestamp parsing and reboot-loop detection
+#   enum          — NodeState, MessageType
+#   logging       — simulator internal diagnostics
+#   os            — file path handling in demo.py and log-parser tests
+#   re            — log line regex in LogParser
+#   tempfile      — temporary log files in unit tests
+#   time          — message timestamps, node uptime
+#   typing        — Optional type hints
+#
+# Requires Python >= 3.10 (list[X] built-in generic hints used in source files).

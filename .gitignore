@@ -1,0 +1,12 @@
+# Virtual environment
+scaffold/venv/
+
+# Pytest cache
+scaffold/.pytest_cache/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Optional
+.DS_Store
